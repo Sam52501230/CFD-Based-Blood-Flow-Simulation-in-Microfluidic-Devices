@@ -1,1 +1,1 @@
-*.txt filter=lfs diff=lfs merge=lfs -text
+Simulation/Data/artery_velocity_data.txt filter=lfs diff=lfs merge=lfs -text
